@@ -1,0 +1,6 @@
+[
+  {"question":"订单支付被拒绝以后，还会保存收据吗？","paths":["checkout.py","gateway.py"]},
+  {"question":"订单总金额怎样计算？如何校验商品数量？","paths":["pricing.py"]},
+  {"question":"成功交易的收据保存在哪里？","paths":["receipts.py","checkout.py"]},
+  {"question":"How is the number of successful receipts reported?","paths":["reports.py"]}
+]

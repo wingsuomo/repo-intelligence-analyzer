@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.venv/
+.cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+var/
+vendor/**/dist/
+.env*
+!.env.example
+.sites-runtime/
+.DS_Store

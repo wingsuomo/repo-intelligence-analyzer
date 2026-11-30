@@ -1,0 +1,28 @@
+{
+  "name": "repo-intelligence",
+  "version": "0.4.1",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/web",
+    "vendor/understand-anything/packages/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build:analyzer": "npm run build --workspace @understand-anything/core",
+    "build": "npm run build:analyzer && npm run build --workspace apps/web",
+    "typecheck": "npm run typecheck --workspace apps/web",
+    "schema": ".venv/bin/python scripts/export_schema.py",
+    "test": ".venv/bin/python -m pytest tests -q",
+    "test:navigation": "node --experimental-strip-types --test tests/navigation.test.mjs",
+    "test:locale": "node --experimental-strip-types --test tests/locale.test.mjs"
+  },
+  "dependencies": {
+    "@understand-anything/core": "0.1.0",
+    "typescript": "^5.9.0"
+  },
+  "devDependencies": {
+    "openapi-typescript": "^7.0.0",
+    "prettier": "^3.10.1"
+  }
+}
